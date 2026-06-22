@@ -1,1 +1,10 @@
+# Ignore auto-generated platform code from language statistics
+windows/* linguist-vendored
+linux/* linguist-vendored
+macos/* linguist-vendored
+
+# Alternative: Ignore all C++ files explicitly if needed
+*.cpp linguist-vendored
+*.h linguist-vendored
+*.cc linguist-vendored
 
