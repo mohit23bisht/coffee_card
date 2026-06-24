@@ -6,7 +6,6 @@ A new Flutter project.
 
 This project is a starting point for a Flutter application.
 
-- Making a New Flutter Project
 - Widgets
 - Material App & Scaffold
 - Stateless Widgets
