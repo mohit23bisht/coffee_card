@@ -1,4 +1,4 @@
-# coffee_card_test
+# coffee_card
 
 A new Flutter project.
 
@@ -6,11 +6,17 @@ A new Flutter project.
 
 This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Making a New Flutter Project
+- Widgets
+- Material App & Scaffold
+- Stateless Widgets
+- Containers
+- Imports & Quick Refactor
+- Columns
+- Rows
+- Images
+- Expanded Widget
+- Buttons & Click Events
+- Stateful Widgets
+- Control Flow in Lists
+- Making Reusable Widgets
